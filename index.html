@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Financial Tracking System</title>
+    <meta charset="UTF-8">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f3f6fc;
+            color: #26334d;
+        }
+
+        header {
+            background-color: #172b4d;
+            color: white;
+            padding: 22px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h2 {
+            font-size: 22px;
+        }
+
+        header span {
+            font-size: 14px;
+            color: #d5e3ff;
+        }
+
+        .container {
+            padding: 50px 8%;
+        }
+
+        .welcome {
+            background-color: #dceaff;
+            padding: 35px;
+            border-radius: 12px;
+            margin-bottom: 35px;
+        }
+
+        .welcome h1 {
+            color: #172b4d;
+            margin-bottom: 12px;
+        }
+
+        .welcome p {
+            color: #53647e;
+            font-size: 16px;
+        }
+
+        .section-title {
+            margin-bottom: 20px;
+            font-size: 22px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background-color: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+            border: 1px solid #e5eaf2;
+        }
+
+        .card h3 {
+            color: #172b4d;
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            color: #718096;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #8793a6;
+            font-size: 13px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>Student Finance</h2>
+        <span>Financial Tracking System</span>
+    </header>
+
+    <div class="container">
+
+        <div class="welcome">
+            <h1>Welcome to Student Financial Tracking System</h1>
+            <p>Manage your money, track your spending and plan your monthly budget easily.</p>
+        </div>
+
+        <h2 class="section-title">Manage Your Finances</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Manage Account</h3>
+                <p>Manage your personal information and financial accounts.</p>
+            </div>
+
+            <div class="card">
+                <h3>Manage Expenses</h3>
+                <p>Record and monitor your daily expenses.</p>
+            </div>
+
+            <div class="card">
+                <h3>Manage Income</h3>
+                <p>Keep track of your income and allowances.</p>
+            </div>
+
+            <div class="card">
+                <h3>Monthly Budget</h3>
+                <p>Set and monitor your monthly spending budget.</p>
+            </div>
+
+            <div class="card">
+                <h3>Financial Report</h3>
+                <p>View your financial records and spending summaries.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <footer>
+        Student Financial Tracking System © 2026
+    </footer>
+
+</body>
+</html>
